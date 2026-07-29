@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 2012
+slug  : the-gauss-seidel
+seal  : 382c7ae2cb790c60bf007853a5cc866e98e559df8792ee33cfac973171b628f8
+prev  : 7b9b1ce3bcc0709b6dd1b722f27547abe0644cb8ed1714bb99894b456de5d2fd
+link  : 3d4025c36dbe27e65f37e5ccff2213e18de158d03c2e58886af6dd684009426e
+head  : 27e9ece7321ff017394580c9b88c1e336d1bdb997b25cee35ad786933c6936e4
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
